@@ -58,5 +58,5 @@ A szoftver biztonsági követelményeit kategóriákba sorolhatjuk. A CIA-modell
 * A (accounting):
 -A felhasználók tevékenységét naplózni kell.
 
-A megvalósítandó biztonsági célok tehát a biztonságos adattároláas, a naplózós, a szerepkör alapú hozáférés-védelem,
+A megvalósítandó biztonsági célok tehát a biztonságos adattárolása, a naplózós, a szerepkör alapú hozáférés-védelem,
 valamint a felhasználói fiókok menedzsmentje.

@@ -4,6 +4,7 @@ A rendszerfejlesztés első fázisa a követelmények meghatározása, ahol megf
 ## Funkcionális követelmények
 ### Felhasználókezelés
 A rendszerben kétféle felhasználót különböztetünk meg. Az adminisztrátor felhasználó a többi felhasználóval szemben kiváltságokat élvez, mivel képes adatokat módosítani vagy törölni azokat.
+
 A felhasználók regisztrálhatnak, majd a regisztrált felhasználók beléphetnek. A bejelentkezés segít az adminisztrátorok azonosításában.
 
 ### CAFF funkcionalitás
@@ -43,6 +44,7 @@ A veszélyforrások(threatek) meghatározásához a STRIDE keretrendszert haszn�
 A webáruházat felhasználók(vásárlók/eladók) és adminisztrátorok használják, tehát velük kerülhet interakcióba a rendszer. Mivel a viselkedésükre nincs befolyásunk, ezért a velük történő interakciókat kell bizalmi szempontból helyesen kezelni. A rendszer működéséhez a felhasználók adatainak tárolásán túl szükség lesz a feltöltött képek tárolásásra is, valamint a kapcsolatok létrehozására a feltöltött képek és az azokat feltöltő felhasználó, továbbá a felhasználók és az általuk vásárolt képek között.
 
 A szoftver biztonsági követelményeit kategóriákba sorolhatjuk. A CIA-modell, amely a titkosságot, az integritást és a rendelkezésre állást jelenti, leírja azt a három fontos célt, amelyet a kiberbiztonság terén teljesíteni kell. Másrészt a hitelesítésre, engedélyezésre és elszámolásra utaló AAA modell azokat a módszereket írja le, amelyeken keresztül a kiberbiztonság három fontos célja elérhető.
+
 * **C (confidentiality) :**	
     - A felhasználók adataihoz csak saját maguk és az adminisztrátorok férhetnek hozzá.
     - A felhasználók csak a saját megvásárolt képeiket láthatják és az eladó képeket.

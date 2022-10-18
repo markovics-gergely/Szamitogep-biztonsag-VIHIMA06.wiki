@@ -16,7 +16,7 @@ A szoftvernek a CAFF (CrySyS Animated File Format) formátumot kell támogatnia 
 
 * (az adminisztrátor a korábbiakban említett módon tud adatok módosítani és törölni is)
 
-![UML use-case diagram](/assets/usecase.PNG)
+![UML use-case diagram](/assets/usecase.png)
 
 /* Crysis labor feladatkiírás
 Funkcionalitás

@@ -18,9 +18,8 @@ A szoftvernek a CAFF (CrySyS Animated File Format) formátumot kell támogatnia 
 
 
 ![UML use-case diagram](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/usecase.PNG)
+![Data Flow Model](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/DFM.PNG)
 
-kliens, szerver, CAFF feldolgozó
-STRIDE használata threatek meghatározásánál ?
 
 ## Biztonság
 ### Biztonsági követelmények és célok

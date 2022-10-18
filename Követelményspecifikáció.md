@@ -1,4 +1,4 @@
-#Követelményspecifikáció
+# Követelményspecifikáció
 A rendszerfejlesztés első fázisa a követelmények meghatározása, ahol megfogalmazzuk a rendszertől elvárt funkcionalitást klienns és szerveroldalon, valamint a biztonsági követelményeket.
 
 ## Funkcionális követelmények
@@ -34,7 +34,7 @@ Kliens oldali követelmények
 kliens, szerver, CAFF feldolgozó
 STRIDE használata threatek meghatározásánál ?
 
-## Biztonság:
+## Biztonság
 ### Biztonsági követelmények és célok
 
 A webáruházat felhasználók(vásárlók/eladók) és adminisztrátorok használják, tehát velük kerülhet interakcióba a rendszer. Mivel a viselkedésükre nincs befolyásunk, ezért a velük történő interakciókat kell bizalmi szempontból helyesen kezelni. A rendszer működéséhez a felhasználók adatainak tárolásán túl szükség lesz a feltöltött képek tárolásásra is, valamint a kapcsolatok létrehozására a feltöltött képek és az azokat feltöltő felhasználó, továbbá a felhasználók és az általuk vásárolt képek között.

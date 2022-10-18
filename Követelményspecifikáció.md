@@ -18,10 +18,26 @@ A szoftvernek a CAFF (CrySyS Animated File Format) formátumot kell támogatnia 
 
 
 ![UML use-case diagram](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/usecase.PNG)
+
+
 ![Data Flow Model](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/DFM.PNG)
 
 
 ## Biztonság
+### STRIDE és abuse case-ek
+
+A veszélyforrások(threatek) meghatározásához a STRIDE keretrendszert használjuk, ami a következőket tartalmazza:
+- Megszemélyesítés
+- Hamisítás
+- Tevékenységek letagadása
+- Információszivárgás
+- Szolgáltatás-megtagadás
+- Jogosultsáagi szint emelése
+
+**Lehetséges abuse-case-ek:**
+- Egy felhasználó admnisztrátorként vagy másik felhasználóként próbál bejelentkezni.
+- Egy felhasználó megpróbál hozzáférni másik felhasználó személyes adataihoz.
+
 ### Biztonsági követelmények és célok
 
 A webáruházat felhasználók(vásárlók/eladók) és adminisztrátorok használják, tehát velük kerülhet interakcióba a rendszer. Mivel a viselkedésükre nincs befolyásunk, ezért a velük történő interakciókat kell bizalmi szempontból helyesen kezelni. A rendszer működéséhez a felhasználók adatainak tárolásán túl szükség lesz a feltöltött képek tárolásásra is, valamint a kapcsolatok létrehozására a feltöltött képek és az azokat feltöltő felhasználó, továbbá a felhasználók és az általuk vásárolt képek között.

@@ -4,7 +4,7 @@ Az alkalmazást kliens-szerver architektúra segítségével tervezzük megvaló
 
 A felhasználó a kliens webalkalmazás segítségével jelentkezik be vagy regisztrál, ami HTTPS protokoll segítségével továbbítja a szervernek a szükséges információkat. Az autentikáció JSON web tokenek segítségével HTTP Bearer authentication használatával fog végbemenni.
 
-| ![](/images/clientserver.png) |
+| ![](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/clientserver.png) |
 |:--:|
 | *Kliens-szerver architektúra leegyszerűsítve* |
 
@@ -16,7 +16,7 @@ Az alkalmazás struktúráját elsősorban komponens diagramokon mutatjuk be, k�
 
 A kliensoldali Angular alkalmazás elsősorban az MVC architektúra elveit követi. Fő feladata a felhasználóval való kommunikáció és a szükséges adatok továbbítása a szerver felé és lekérdezések eredményének prezentálása.
 
-| ![](/images/client.png) |
+| ![](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/client.png) |
 |:--:|
 | *Kliens példa komponens diagram* |
 
@@ -32,7 +32,7 @@ A középső üzleti logikai réteg feladata a mindenféle logikai funkciók és
 
 Az architektúrában legalsó adatelérési réteg feladata az adatbázis tábláinak beállítása, és a megfelelő elérési pontok biztosítása a lekérdezéseknek.
 
-| ![](/images/server.png) |
+| ![](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/server.png) |
 |:--:|
 | *Szerver komponens diagram* |
 
@@ -59,8 +59,8 @@ A támadási felület csökkentésére nem csak a szolgáltatáson keresztüli j
 
 A rendszer viselkedését pár példa szekvencián keresztül mutatjuk be, ahol a főbb funkciók használata van bemutatva.
 
-![](/images/upload.png)
+![](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/upload.png)
 
-![](/images/download.png)
+![](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/download.png)
 
 TBA

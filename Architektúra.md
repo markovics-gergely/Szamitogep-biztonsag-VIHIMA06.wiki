@@ -59,8 +59,18 @@ A támadási felület csökkentésére nem csak a szolgáltatáson keresztüli j
 
 A rendszer viselkedését pár példa szekvencián keresztül mutatjuk be, ahol a főbb funkciók használata van bemutatva.
 
+![login](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/login.PNG)
+
+![register](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/register.PNG)
+
 ![upload](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/upload.PNG)
 
 ![download](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/download.PNG)
 
-TBA
+![purchasecaff](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/purchasecaff.PNG)
+
+![writecomment](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/writecomment.PNG)
+
+![viewlibrary](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/viewlibrary.PNG)
+
+![viewstore](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/viewstore.PNG)

@@ -7,6 +7,8 @@ A SonarQube egy hatákony eszköz a kódminőség és biztonság ellenőrzésér
 
 A rendszer ilyen állapotában már véglegesnek tekinthető, teljes mértékben futásképes volt, azonban a rendszer jelzett 1 bugot és 27 "code smell"-t, ami többségében a felesleges változók deklarálását, függvényeknek átadását jelentette vagy esetleg egyes classok adattagok láthatóságának a "korlátozását" javasolta.
 
+A teszt gyors újraindításához készült egy .bat fájl.
+
 | ![sonar2](https://github.com/markovics-gergely/Szamitogep-biztonsag-VIHIMA06/blob/main/assets/sonar2.PNG) |
 |:--:|
 | *SonarQube teszteredmény javítás után* |
